@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.hagozbroke.eldermere",
+        "sha256_cert_fingerprints": ["A9:E3:51:1B:80:7C:15:70:16:FF:5B:66:A9:65:7F:E3:75:A0:76:06:EC:73:CF:6F:24:1A:A9:4B:F0:19:DE:87"]
+      }
+    }]
